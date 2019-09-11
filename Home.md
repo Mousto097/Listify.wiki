@@ -1,17 +1,17 @@
 # Welcome to the TodoList wiki!
 
-##  Getting Started
+###  Getting Started
 
 TBD
 
-## Prerequisites
+### Prerequisites
 
 TBD
 
-## Installing
+### Installing
 
 TBD
 
-## Setting up a New Project
+### Setting up a New Project
 
 TBD
